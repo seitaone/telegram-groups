@@ -37,6 +37,7 @@
 | 突发新闻 | [@breakingnews_t](https://t.me/breakingnews_t) | 8,430 | 突发新闻推送服务（简体中文）。 |
 | Readhub | [@readhub_cn](https://t.me/readhub_cn) | 8,297 | 每天三分钟的科技新闻聚合阅读。 |
 | 财经快讯 | [@fnnew](https://t.me/fnnew) | 8,253 | 最新最全全球财经资讯24小时不。 |
+| 黄金外汇市场观察 | [@huangjinwaihui1](https://t.me/huangjinwaihui1) | 776 | 中文现货黄金与外汇市场观察，整理盘前观察、每周关键价位速查表和复盘笔记。 |
 | 日本 共同网 朝日新闻 日经中文网 | [@jp_rss](https://t.me/jp_rss) | 7,911 | 知乎日报 纽约时报 BBC中文。 |
 | NS新闻转报 | [@SwitchNewCN](https://t.me/SwitchNewCN) | 7,344 | 官方信息请看。 |
 | Free網絡信息自由門 （纯事件为主的翻墙free公益网友闲极无聊自媒体） | [@todayfreedom](https://t.me/todayfreedom) | 7,251 | 網絡信息自由門 纯事件报道。 |
